@@ -4,7 +4,8 @@
 
 ## প্রকাশিত অধ্যায়সমূহ
 
-1. [Lesson 01: First Principles Thinking, Logical Fallacies ও Feynman Technique — মস্তিষ্কের অপারেটিং সিস্টেম](./01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [Audio / Read-Aloud Script](./01-logic-and-reasoning/lesson-01-audio-script.txt)
+1. [Lesson 01: First Principles Thinking, Logical Fallacies ও Feynman Technique](./01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [Audio Script](./01-logic-and-reasoning/lesson-01-audio-script.txt)
+2. [Lesson 02: গণিত মুখস্থ নয়, প্যাটার্ন চেনার মজার খেলা — প্রকৃতির সংখ্যার রহস্য](./02-pattern-based-math/lesson-02-magic-of-patterns-and-numbers.md) | [Audio Script](./02-pattern-based-math/lesson-02-audio-script.txt)
 
 ## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-logic-and-reasoning/` — যুক্তিবিদ্যা, সত্য-মিথ্যা যাচাই ও Logical Fallacies
