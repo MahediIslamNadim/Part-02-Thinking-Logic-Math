@@ -2,7 +2,11 @@
 
 **স্তর:** Level 1 (চিন্তার মূল হাতিয়ার — ১২–১৫ বছর বয়সীদের শুরুর ধাপ)
 
-## এই Part-এ কী কী থাকবে
+## প্রকাশিত অধ্যায়সমূহ
+
+1. [Lesson 01: First Principles Thinking, Logical Fallacies ও Feynman Technique — মস্তিষ্কের অপারেটিং সিস্টেম](./01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [Audio / Read-Aloud Script](./01-logic-and-reasoning/lesson-01-audio-script.txt)
+
+## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
 * `01-logic-and-reasoning/` — যুক্তিবিদ্যা, সত্য-মিথ্যা যাচাই ও Logical Fallacies
 * `02-pattern-based-math/` — মুখস্থ নয়, প্যাটার্ন ও জ্যামিতিক দৃষ্টিতে গণিত
 * `03-learning-how-to-learn/` — `Feynman Technique`, Active Recall ও Spaced Repetition
