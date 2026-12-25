@@ -1,19 +1,9 @@
-# Part 02: Thinking Tools, Logic & Pattern Math
+# Part 02: Thinking, Logic & Math (Zero to Mastery)
 
-**স্তর:** Level 1 (চিন্তার মূল হাতিয়ার — ১২–১৫ বছর বয়সীদের শুরুর ধাপ)
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles Thinking`, প্যাটার্ন-ভিত্তিক গণিত এবং `Probability` শেখার ওপেন-সোর্স কারিকুলাম।
 
-## প্রকাশিত অধ্যায়সমূহ
+## লেসন তালিকা (Lessons)
 
-1. [Lesson 01: First Principles Thinking, Logical Fallacies ও Feynman Technique](./01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [Audio Script](./01-logic-and-reasoning/lesson-01-audio-script.txt)
-2. [Lesson 02: গণিত মুখস্থ নয়, প্যাটার্ন চেনার মজার খেলা — প্রকৃতির সংখ্যার রহস্য](./02-pattern-based-math/lesson-02-magic-of-patterns-and-numbers.md) | [Audio Script](./02-pattern-based-math/lesson-02-audio-script.txt)
-
-## এই Part-এর সম্পূর্ণ ফোল্ডার পরিকল্পনা
-* `01-logic-and-reasoning/` — যুক্তিবিদ্যা, সত্য-মিথ্যা যাচাই ও Logical Fallacies
-* `02-pattern-based-math/` — মুখস্থ নয়, প্যাটার্ন ও জ্যামিতিক দৃষ্টিতে গণিত
-* `03-learning-how-to-learn/` — `Feynman Technique`, Active Recall ও Spaced Repetition
-* `04-mental-models/` — `First Principles` ও Inversion Thinking
-
-## নেভিগেশন
-| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
-| :--- | :--- | :--- |
-| [Part-01-Zero-to-Literacy](https://github.com/MahediIslamNadim/Part-01-Zero-to-Literacy) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-03-Core-Science](https://github.com/MahediIslamNadim/Part-03-Core-Science) |
+- **Lesson 01:** [First Principles Thinking, Logical Fallacies ও Feynman Technique](01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [অডিও স্ক্রিপ্ট](01-logic-and-reasoning/lesson-01-audio-script.txt)
+- **Lesson 02:** [প্যাটার্ন ও সংখ্যার জাদু — Fibonacci ও Compounding](02-pattern-based-math/lesson-02-magic-of-patterns-and-numbers.md) | [অডিও স্ক্রিপ্ট](02-pattern-based-math/lesson-02-audio-script.txt)
+- **Lesson 03:** [Probability (সম্ভাবনা) — ভাগ্য নয়, হিসাব করে স্মার্ট সিদ্ধান্ত নেওয়া](03-probability-and-decisions/lesson-03-probability-luck-and-smart-decisions.md) | [অডিও স্ক্রিপ্ট](03-probability-and-decisions/lesson-03-audio-script.txt)
