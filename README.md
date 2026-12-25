@@ -1,9 +1,10 @@
-# Part 02: Thinking, Logic & Math (Zero to Mastery)
+# Part 02: Thinking, Logic & Math (চিন্তার শক্তি, যুক্তি ও গণিত)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles Thinking`, প্যাটার্ন-ভিত্তিক গণিত এবং `Probability` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability` এবং `Compound Growth` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
-- **Lesson 01:** [First Principles Thinking, Logical Fallacies ও Feynman Technique](01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [অডিও স্ক্রিপ্ট](01-logic-and-reasoning/lesson-01-audio-script.txt)
-- **Lesson 02:** [প্যাটার্ন ও সংখ্যার জাদু — Fibonacci ও Compounding](02-pattern-based-math/lesson-02-magic-of-patterns-and-numbers.md) | [অডিও স্ক্রিপ্ট](02-pattern-based-math/lesson-02-audio-script.txt)
-- **Lesson 03:** [Probability (সম্ভাবনা) — ভাগ্য নয়, হিসাব করে স্মার্ট সিদ্ধান্ত নেওয়া](03-probability-and-decisions/lesson-03-probability-luck-and-smart-decisions.md) | [অডিও স্ক্রিপ্ট](03-probability-and-decisions/lesson-03-audio-script.txt)
+- **Lesson 01:** [First Principles, Logical Fallacies ও Feynman Technique](01-logic-and-reasoning/lesson-01-first-principles-fallacies-feynman.md) | [অডিও স্ক্রিপ্ট](01-logic-and-reasoning/lesson-01-audio-script.txt)
+- **Lesson 02:** [প্যাটার্ন ও সংখ্যার জাদু (Fibonacci ও প্রকৃতির গণিত)](02-pattern-based-math/lesson-02-magic-of-patterns-and-numbers.md) | [অডিও স্ক্রিপ্ট](02-pattern-based-math/lesson-02-audio-script.txt)
+- **Lesson 03:** [Probability, ভাগ্য বনাম গণিত ও স্মার্ট সিদ্ধান্ত](03-probability-and-decisions/lesson-03-probability-luck-and-smart-decisions.md) | [অডিও স্ক্রিপ্ট](03-probability-and-decisions/lesson-03-audio-script.txt)
+- **Lesson 04:** [Compound Growth ও Exponential জাদু — প্রতিদিন মাত্র ১% উন্নতি](04-compounding-and-growth/lesson-04-compound-growth-1-percent-daily-and-exponential-magic.md) | [অডিও স্ক্রিপ্ট](04-compounding-and-growth/lesson-04-audio-script.txt)
