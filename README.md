@@ -1,6 +1,6 @@
 # Part 02: Thinking, Logic & Math (চিন্তার শক্তি, যুক্তি ও গণিত)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, এবং `Statistics & Graphs` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, এবং `Bayesian Thinking & Expected Value` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [Compound Growth ও Exponential জাদু — প্রতিদিন মাত্র ১% উন্নতি](04-compounding-and-growth/lesson-04-compound-growth-1-percent-daily-and-exponential-magic.md) | [অডিও স্ক্রিপ্ট](04-compounding-and-growth/lesson-04-audio-script.txt)
 - **Lesson 05:** [Cognitive Biases ও Pareto 80/20 Rule](05-cognitive-biases-and-models/lesson-05-cognitive-biases-pareto-80-20-and-mental-models.md) | [অডিও স্ক্রিপ্ট](05-cognitive-biases-and-models/lesson-05-audio-script.txt)
 - **Lesson 06:** [Mean বনাম Median ও Correlation vs Causation](06-statistics-and-graphs/lesson-06-mean-median-correlation-vs-causation-and-reading-graphs.md) | [অডিও স্ক্রিপ্ট](06-statistics-and-graphs/lesson-06-audio-script.txt)
+- **Lesson 07:** [Expected Value, Bayes' Theorem ও Asymmetric Risk](07-expected-value-and-bayesian-thinking/lesson-07-expected-value-bayes-theorem-and-asymmetric-risk.md) | [অডিও স্ক্রিপ্ট](07-expected-value-and-bayesian-thinking/lesson-07-audio-script.txt)
