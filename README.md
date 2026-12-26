@@ -1,6 +1,6 @@
 # Part 02: Thinking, Logic & Math (চিন্তার শক্তি, যুক্তি ও গণিত)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, এবং `Bayesian Thinking & Expected Value` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, `Bayesian Thinking & Expected Value`, এবং `Vectors & Matrices (Linear Algebra)` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [Cognitive Biases ও Pareto 80/20 Rule](05-cognitive-biases-and-models/lesson-05-cognitive-biases-pareto-80-20-and-mental-models.md) | [অডিও স্ক্রিপ্ট](05-cognitive-biases-and-models/lesson-05-audio-script.txt)
 - **Lesson 06:** [Mean বনাম Median ও Correlation vs Causation](06-statistics-and-graphs/lesson-06-mean-median-correlation-vs-causation-and-reading-graphs.md) | [অডিও স্ক্রিপ্ট](06-statistics-and-graphs/lesson-06-audio-script.txt)
 - **Lesson 07:** [Expected Value, Bayes' Theorem ও Asymmetric Risk](07-expected-value-and-bayesian-thinking/lesson-07-expected-value-bayes-theorem-and-asymmetric-risk.md) | [অডিও স্ক্রিপ্ট](07-expected-value-and-bayesian-thinking/lesson-07-audio-script.txt)
+- **Lesson 08:** [Vectors, Matrices ও Coordinates — 3D গেম, ড্রোন আর AI-এর গোপন ভাষা](08-linear-algebra-and-vectors/lesson-08-vectors-matrices-and-coordinates-the-language-of-3d-and-ai.md) | [অডিও স্ক্রিপ্ট](08-linear-algebra-and-vectors/lesson-08-audio-script.txt)
