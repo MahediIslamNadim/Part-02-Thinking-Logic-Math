@@ -1,6 +1,6 @@
 # Part 02: Thinking, Logic & Math (চিন্তার শক্তি, যুক্তি ও গণিত)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, `Bayesian Thinking & Expected Value`, `Vectors & Matrices (Linear Algebra)`, `Calculus Intuition (Derivatives & Integrals)`, এবং `Differential Equations & Feedback Loops` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, `Bayesian Thinking & Expected Value`, `Vectors & Matrices (Linear Algebra)`, `Calculus Intuition (Derivatives & Integrals)`, `Differential Equations & Feedback Loops`, এবং `Fourier Transform, Shannon Entropy & Signal-to-Noise Ratio` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [Vectors, Matrices ও Coordinates — 3D গেম, ড্রোন আর AI-এর গোপন ভাষা](08-linear-algebra-and-vectors/lesson-08-vectors-matrices-and-coordinates-the-language-of-3d-and-ai.md) | [অডিও স্ক্রিপ্ট](08-linear-algebra-and-vectors/lesson-08-audio-script.txt)
 - **Lesson 09:** [ভয় ছাড়াই Calculus — Derivative (পরিবর্তনের হার) ও Integral (মোট যোগফল)](09-calculus-intuition-from-zero/lesson-09-calculus-derivatives-and-integrals-without-fear.md) | [অডিও স্ক্রিপ্ট](09-calculus-intuition-from-zero/lesson-09-audio-script.txt)
 - **Lesson 10:** [Differential Equations ও Feedback Loops — প্রকৃতি, মহামারি ও PID-এর গণিত](10-differential-equations-and-systems/lesson-10-differential-equations-feedback-loops-and-modeling-change.md) | [অডিও স্ক্রিপ্ট](10-differential-equations-and-systems/lesson-10-audio-script.txt)
+- **Lesson 11:** [Fourier Transform, Information Theory (Shannon Entropy) ও Signal-to-Noise Ratio — শব্দ, ছবি, Wi-Fi এবং ডেটা কম্প্রেশনের গোপন গণিত](11-information-theory-and-fourier-math/lesson-11-fourier-transform-shannon-entropy-and-signal-to-noise.md) | [অডিও স্ক্রিপ্ট](11-information-theory-and-fourier-math/lesson-11-audio-script.txt)
