@@ -1,6 +1,6 @@
 # Part 02: Thinking, Logic & Math (চিন্তার শক্তি, যুক্তি ও গণিত)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, `Bayesian Thinking & Expected Value`, `Vectors & Matrices (Linear Algebra)`, `Calculus Intuition (Derivatives & Integrals)`, `Differential Equations & Feedback Loops`, `Fourier Transform & Shannon Entropy`, `Graph Theory, Networks & Optimization`, এবং `Chaos Theory, Fractals & Power Laws` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `First Principles`, `Logical Fallacies`, `Fibonacci Patterns`, `Probability`, `Compound Growth`, `Cognitive Biases`, `Statistics & Graphs`, `Bayesian Thinking & Expected Value`, `Vectors & Matrices (Linear Algebra)`, `Calculus Intuition (Derivatives & Integrals)`, `Differential Equations & Feedback Loops`, `Fourier Transform & Shannon Entropy`, `Graph Theory, Networks & Optimization`, `Chaos Theory, Fractals & Power Laws`, এবং `Monte Carlo Simulation, Random Walks & Risk Modeling` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -17,3 +17,4 @@
 - **Lesson 11:** [Fourier Transform, Information Theory (Shannon Entropy) ও Signal-to-Noise Ratio — শব্দ, ছবি, Wi-Fi এবং ডেটা কম্প্রেশনের গোপন গণিত](11-information-theory-and-fourier-math/lesson-11-fourier-transform-shannon-entropy-and-signal-to-noise.md) | [অডিও স্ক্রিপ্ট](11-information-theory-and-fourier-math/lesson-11-audio-script.txt)
 - **Lesson 12:** [Graph Theory, Networks ও Optimization — Google Maps, সামাজিক নেটওয়ার্ক এবং সবচেয়ে কম খরচে সমাধানের গণিত](12-graph-theory-networks-and-optimization/lesson-12-graph-theory-networks-and-optimization.md) | [অডিও স্ক্রিপ্ট](12-graph-theory-networks-and-optimization/lesson-12-audio-script.txt)
 - **Lesson 13:** [Chaos Theory, Fractals ও Power Laws — প্রজাপতির ডানার ঝাপটা, প্রকৃতির জ্যামিতি এবং অপ্রত্যাশিত ঝড়ের গণিত](13-chaos-theory-fractals-and-power-laws/lesson-13-chaos-theory-fractals-and-power-laws.md) | [অডিও স্ক্রিপ্ট](13-chaos-theory-fractals-and-power-laws/lesson-13-audio-script.txt)
+- **Lesson 14:** [Monte Carlo Simulation, Random Walks ও Risk Modeling — অনিশ্চয়তার দুনিয়ায় হাজার বার ভবিষ্যৎ পরীক্ষা করার গণিত](14-monte-carlo-simulation-and-stochastic-thinking/lesson-14-monte-carlo-simulation-random-walks-and-risk-modeling.md) | [অডিও স্ক্রিপ্ট](14-monte-carlo-simulation-and-stochastic-thinking/lesson-14-audio-script.txt)
